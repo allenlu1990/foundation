@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.demandplatform.project.base.mapper.FactoryInfoMapper">
+
+    <resultMap type="FactoryInfo" id="FactoryInfoResult">
+        <id property="factoryId" column="factory_id"/>
+        <result property="factoryName" column="factory_name"/>
+        <result property="factoryCode" column="factory_code"/>
+        <result property="deptId" column="dept_id"/>
+        <result property="factoryWholeName" column="factory_whole_name"/>
+        <result property="attribute1" column="attribute1"/>
+        <result property="attribute2" column="attribute2"/>
+        <result property="attribute3" column="attribute3"/>
+        <result property="remark" column="remark"/>
+    </resultMap>
+
+    <sql id="selectFactoryInfoVo">
+        select factory_id, factory_name, factory_code, dept_id, factory_whole_name,
+            attribute1, attribute2, attribute3, remark
+		from base_factory_info
+    </sql>
+
+    <select id="selectFactoryInfoList" resultMap="FactoryInfoResult">
+        <include refid="selectFactoryInfoVo"/>
+        <where>
+            <if test="factoryInfo.factoryName != null and factoryInfo.factoryName != ''">
+                AND factory_name like concat('%', #{factoryInfo.factoryName}, '%')
+            </if>
+            <if test="factoryInfo.factoryCode != null and factoryInfo.factoryCode != ''">
+                AND factory_code = #{factoryInfo.factoryCode}
+            </if>
+            <if test="factoryInfo.deptId != null">
+                AND dept_id = #{factoryInfo.deptId}
+            </if>
+        </where>
+        order by factory_id
+    </select>
+
+    <select id="selectFactoryInfoById" parameterType="Long" resultMap="FactoryInfoResult">
+        <include refid="selectFactoryInfoVo"/>
+        where factory_id = #{factoryId}
+    </select>
+    <select id="checkFactoryInfoUnique" parameterType="FactoryInfo" resultMap="FactoryInfoResult">
+        <include refid="selectFactoryInfoVo"/>
+        where factory_code = #{factoryCode}
+    </select>
+
+    <insert id="insertFactoryInfo" parameterType="FactoryInfo" useGeneratedKeys="true" keyProperty="factoryId">
+        insert into base_factory_info
+        <trim prefix="(" suffix=")" suffixOverrides=",">
+            <if test="factoryName != null  and factoryName != ''">factory_name,</if>
+            <if test="factoryCode != null  and factoryCode != ''">factory_code,</if>
+            <if test="deptId != null">dept_id,</if>
+            <if test="factoryWholeName != null  and factoryWholeName != ''">factory_whole_name,</if>
+            <if test="attribute1 != null  and attribute1 != ''">attribute1,</if>
+            <if test="attribute2 != null  and attribute2 != ''">attribute2,</if>
+            <if test="attribute3 != null  and attribute3 != ''">attribute3,</if>
+            <if test="remark != null  and remark != ''">remark,</if>
+        </trim>
+        <trim prefix="values (" suffix=")" suffixOverrides=",">
+            <if test="factoryName != null  and factoryName != ''">#{factoryName},</if>
+            <if test="factoryCode != null  and factoryCode != ''">#{factoryCode},</if>
+            <if test="deptId != null">#{deptId},</if>
+            <if test="factoryWholeName != null  and factoryWholeName != ''">#{factoryWholeName},</if>
+            <if test="attribute1 != null  and attribute1 != ''">#{attribute1},</if>
+            <if test="attribute2 != null  and attribute2 != ''">#{attribute2},</if>
+            <if test="attribute3 != null  and attribute3 != ''">#{attribute3},</if>
+            <if test="remark != null  and remark != ''">#{remark},</if>
+        </trim>
+    </insert>
+
+    <update id="updateFactoryInfo" parameterType="FactoryInfo">
+        update base_factory_info
+        <trim prefix="SET" suffixOverrides=",">
+            <if test="factoryName != null">factory_name = #{factoryName},</if>
+            <if test="factoryCode != null">factory_code = #{factoryCode},</if>
+            <if test="deptId != null">dept_id = #{deptId},</if>
+            <if test="factoryWholeName != null">factory_whole_name = #{factoryWholeName},
+            </if>
+            <if test="attribute1 != null">attribute1 = #{attribute1},</if>
+            <if test="attribute2 != null">attribute2 = #{attribute2},</if>
+            <if test="attribute3 != null">attribute3 = #{attribute3},</if>
+            <if test="remark != null">remark = #{remark},</if>
+        </trim>
+        where factory_id = #{factoryId}
+    </update>
+
+    <delete id="deleteFactoryInfoById" parameterType="Long">
+        delete from base_factory_info where factory_id = #{factoryId}
+    </delete>
+
+    <delete id="deleteFactoryInfoByIds" parameterType="String">
+        delete from base_factory_info where factory_id in
+        <foreach item="factoryId" collection="array" open="(" separator="," close=")">
+            #{factoryId}
+        </foreach>
+    </delete>
+
+</mapper>

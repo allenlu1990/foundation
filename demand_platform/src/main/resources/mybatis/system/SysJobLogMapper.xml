@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.demandplatform.project.monitor.mapper.SysJobLogMapper">
+
+    <resultMap type="SysJobLog" id="SysJobLogResult">
+        <id property="jobLogId" column="job_log_id"/>
+        <result property="jobId" column="job_id"/>
+        <result property="jobName" column="job_name"/>
+        <result property="jobType" column="job_type"/>
+        <result property="jobGroup" column="job_group"/>
+        <result property="invokeTarget" column="invoke_target"/>
+        <result property="jobMessage" column="job_message"/>
+        <result property="status" column="status"/>
+        <result property="exceptionInfo" column="exception_info"/>
+        <result property="createTime" column="create_time"/>
+    </resultMap>
+
+    <sql id="selectJobLogVo">
+        select l.job_log_id, l.job_id, l.job_name, l.job_group, l.invoke_target, l.job_message, l.status, l.exception_info, l.create_time, j.job_type
+		from sys_job_log l
+		left join sys_job j on l.job_id = j.job_id
+    </sql>
+
+    <select id="selectJobLogList" resultMap="SysJobLogResult">
+        <include refid="selectJobLogVo"/>
+        <where>
+            <if test="jobLog.jobName != null and jobLog.jobName != ''">
+                AND l.job_name like concat('%', #{jobLog.jobName}, '%')
+            </if>
+            <if test="jobLog.jobGroup != null and jobLog.jobGroup != ''">
+                AND l.job_group = #{jobLog.jobGroup}
+            </if>
+            <if test="jobLog.status != null and jobLog.status != ''">
+                AND l.status = #{jobLog.status}
+            </if>
+            <if test="jobLog.invokeTarget != null and jobLog.invokeTarget != ''">
+                AND l.invoke_target like concat('%', #{jobLog.invokeTarget}, '%')
+            </if>
+            <if test="jobLog.startTime != null and jobLog.startTime != ''"><!-- 开始时间检索 -->
+                and date_format(l.create_time,'%y%m%d') &gt;= date_format(#{jobLog.startTime},'%y%m%d')
+            </if>
+            <if test="jobLog.endTime != null and jobLog.endTime != ''"><!-- 结束时间检索 -->
+                and date_format(l.create_time,'%y%m%d') &lt;= date_format(#{jobLog.endTime},'%y%m%d')
+            </if>
+            <if test="jobLog.jobType != null and jobLog.jobType != ''">
+                AND j.job_type = #{jobLog.jobType}
+            </if>
+            <if test="jobLog.jobTypeList != null and jobLog.jobTypeList.size > 0">
+                AND j.job_type IN
+                <foreach collection="jobLog.jobTypeList" item="item" open="(" separator="," close=")">
+                    #{item}
+                </foreach>
+            </if>
+            order by l.create_time desc
+        </where>
+    </select>
+
+</mapper>

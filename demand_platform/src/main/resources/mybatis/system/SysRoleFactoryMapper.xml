@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.demandplatform.project.system.mapper.SysRoleFactoryMapper">
+
+    <resultMap type="SysRoleFactory" id="SysRoleFactoryResult">
+        <result property="roleId" column="role_id"/>
+        <result property="factoryId" column="factory_id"/>
+    </resultMap>
+
+    <delete id="deleteRoleFactoryByRoleId" parameterType="Long">
+		delete from sys_role_factory where role_id=#{roleId}
+	</delete>
+
+    <select id="selectCountRoleFactoryByFactoryId" resultType="Integer">
+	    select count(1) from sys_role_factory where factory_id=#{factoryId}
+	</select>
+
+    <delete id="deleteRoleFactory" parameterType="Long">
+        delete from sys_role_factory where role_id in
+        <foreach collection="array" item="roleId" open="(" separator="," close=")">
+            #{roleId}
+        </foreach>
+    </delete>
+
+    <insert id="batchRoleFactory">
+        insert into sys_role_factory(role_id, factory_id) values
+        <foreach item="item" index="index" collection="list" separator=",">
+            (#{item.roleId},#{item.factoryId})
+        </foreach>
+    </insert>
+
+
+    <select id="selectByRoleId" parameterType="Long" resultMap="SysRoleFactoryResult">
+	    select role_id, factory_id from sys_role_factory where role_id=#{roleId}
+	</select>
+
+    <select id="selectFactoryIdListByRoleId" parameterType="Long" resultType="Long">
+		select factory_id
+		from sys_role_factory
+        where role_id = #{roleId}
+	</select>
+
+</mapper>

@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="BranchesTreeState">
+    <expand>
+      <path>
+        <item name="ROOT" type="e8cecc67:BranchNodeDescriptor" />
+        <item name="LOCAL_ROOT" type="e8cecc67:BranchNodeDescriptor" />
+      </path>
+    </expand>
+    <select />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="f00e7054-73fc-4fc1-b6ea-6c5c0c4e38a7" name="Default Changelist" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/libraries/Maven__org_projectlombok_lombok_1_18_4.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/uiDesigner.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/common/utils/Message.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/framework/httpApi/api/MessageApi.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/framework/httpApi/interceptor/MessageInterceptor.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/project/base/domain/NodeCpkInfo.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__com_codepoetics_protonpack_1_8.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__com_sun_mail_javax_mail_1_6_2.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__io_springfox_springfox_swagger_ui_2_9_2.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__io_swagger_swagger_annotations_1_5_21.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__io_swagger_swagger_models_1_5_21.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__javax_activation_activation_1_1.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__org_eclipse_milo_bsd_parser_core_0_2_4.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__org_eclipse_milo_sdk_client_0_2_4.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__org_eclipse_milo_sdk_core_0_2_4.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__org_eclipse_milo_stack_client_0_2_4.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__org_eclipse_milo_stack_core_0_2_4.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__org_jooq_jool_0_9_10.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__org_springframework_boot_spring_boot_starter_mail_2_1_1_RELEASE.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/common/utils/Dingdingutils.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/common/utils/HBaseUtils.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/common/utils/echart/EchartsUtil.java" beforeDir="false" afterPath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/common/utils/echart/EchartsUtil.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/common/utils/email/EmailUtils.java" beforeDir="false" afterPath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/common/utils/email/EmailUtils.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/common/utils/email/domain/AttachmentBean.java" beforeDir="false" afterPath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/common/utils/email/domain/AttachmentFile.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/common/utils/file/FileUploadUtils.java" beforeDir="false" afterPath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/common/utils/file/FileUploadUtils.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/common/utils/ip/AddressUtils.java" beforeDir="false" afterPath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/common/utils/ip/AddressUtils.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/common/utils/poi/ExcelUtil.java" beforeDir="false" afterPath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/common/utils/poi/ExcelUtil.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/framework/config/ResourcesConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/framework/config/ResourcesConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/framework/config/RuoYiConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/framework/config/SccConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/framework/config/SwaggerConfig.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/framework/httpApi/api/C6WorkerInOutAPi.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/framework/httpApi/api/DingDingSendApi.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/framework/httpApi/api/MyHttpTest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/framework/httpApi/domain/C6Result.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/framework/httpApi/domain/UnitPlanBean.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/framework/task/BoardAttributesTask.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/framework/task/CartridgeCleanDingdingTask.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/framework/task/CmkMailTask.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/framework/task/CmkTask.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/framework/task/CopperThicknessTask.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/framework/task/CpkTask.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/framework/task/DrBrokenTask.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/framework/task/EdgeStatusCheckTask.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/framework/task/GatherDuty.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/framework/task/GatherIGS.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/framework/task/GoldSaltMailTask.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/framework/task/HbaseDataTask.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/framework/task/IgsElectricitySubscriptionTask.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/framework/task/IgsPatternSubscriptionTask.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/framework/task/IgsSignalSubscriptionTask.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/framework/task/IgsSubscriptionTask.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/framework/task/IocTask.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/framework/task/MailTask.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/framework/task/ManageXTask.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/framework/task/OnlineRateEmailTask.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/framework/task/PalletStaticEmailTask.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/framework/task/PalletStaticTask.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/framework/task/PhotoelectricityStaticEmailTask.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/framework/task/PhotoelectricityStaticTask.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/framework/task/ProductPlanTimeoutWarningTask.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/framework/task/SignalSubscriptionTask.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/framework/task/SignalSubscriptionThread.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/framework/task/Test1.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/framework/task/Test1Utils.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/framework/task/WarnMessageTask.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/framework/task/domain/BoardMailBean.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/framework/task/domain/CmkMailBean.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/framework/task/domain/GoldSaltMailBean.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/framework/task/domain/MailBean.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/framework/task/domain/N7BoardMailBean.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/framework/task/domain/PhotoelectricityStaticMailBean.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/framework/task/domain/ProcedureMailBean.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/framework/task/domain/ProcessMailBean.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/framework/task/domain/SmartUnitMailBean.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/framework/task/handler/CmkDataHandler.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/framework/task/handler/CpkDataHandler.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/framework/task/handler/DutyRateHandler.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/framework/task/handler/Handler.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/framework/task/handler/HttpLogin.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/framework/task/handler/LotionDataHandler.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/framework/task/handler/ManagementXHandler.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/framework/task/handler/ProductRateHandler.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/framework/task/handler/ScarpeDataHandler.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/project/base/controller/CpkRecordController.java" beforeDir="false" afterPath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/project/base/controller/CpkRecordController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/project/base/controller/IocRecordController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/project/base/mapper/CpkRecordMapper.java" beforeDir="false" afterPath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/project/base/mapper/CpkRecordMapper.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/project/base/mapper/NodeRecordMapper.java" beforeDir="false" afterPath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/project/base/mapper/NodeRecordMapper.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/project/base/service/ICpkRecordService.java" beforeDir="false" afterPath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/project/base/service/ICpkRecordService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/project/base/service/impl/CpkRecordServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/project/base/service/impl/CpkRecordServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/project/base/service/impl/NodeRecordServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/project/base/service/impl/NodeRecordServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/project/common/CommonController.java" beforeDir="false" afterPath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/project/common/CommonController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/project/system/controller/SysDictDataController.java" beforeDir="false" afterPath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/project/system/controller/SysDictDataController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/project/system/controller/SysProfileController.java" beforeDir="false" afterPath="$PROJECT_DIR$/data_center/src/main/java/com/datacenter/project/system/controller/SysProfileController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/resources/application-dev.yml" beforeDir="false" afterPath="$PROJECT_DIR$/data_center/src/main/resources/application-dev.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/resources/application-pro.yml" beforeDir="false" afterPath="$PROJECT_DIR$/data_center/src/main/resources/application-pro.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/resources/application.yml" beforeDir="false" afterPath="$PROJECT_DIR$/data_center/src/main/resources/application.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_center/src/main/resources/banner.txt" beforeDir="false" afterPath="$PROJECT_DIR$/data_center/src/main/resources/banner.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/data_center/src/main/resources/pom.xml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CodeStyleSettingsInfer">
+    <option name="done" value="true" />
+  </component>
+  <component name="ComposerSettings">
+    <execution />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectCodeStyleSettingsMigration">
+    <option name="version" value="1" />
+  </component>
+  <component name="ProjectId" id="25iaoXk7Pyqaop98CPWhm26EI9l" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">
+    <property name="RequestMappingsPanelOrder0" value="0" />
+    <property name="RequestMappingsPanelOrder1" value="1" />
+    <property name="RequestMappingsPanelWidth0" value="75" />
+    <property name="RequestMappingsPanelWidth1" value="75" />
+    <property name="RunOnceActivity.OpenProjectViewOnStart" value="true" />
+    <property name="RunOnceActivity.ShowReadmeOnStart" value="true" />
+    <property name="SHARE_PROJECT_CONFIGURATION_FILES" value="true" />
+    <property name="WebServerToolWindowFactoryState" value="false" />
+    <property name="aspect.path.notification.shown" value="true" />
+    <property name="last_opened_file_path" value="$PROJECT_DIR$/data_center/src/main/resources" />
+    <property name="project.structure.last.edited" value="SDKs" />
+    <property name="project.structure.proportion" value="0.0" />
+    <property name="project.structure.side.proportion" value="0.2" />
+  </component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\D\Code_Repo\javaRepo\data_center_2\data_center\data_center\src\main\resources" />
+    </key>
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="com.datacenter.project.base.domain" />
+      <recent name="com.datacenter.framework.httpApi.domain" />
+      <recent name="com.datacenter.framework.httpApi.interceptor" />
+    </key>
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\D\Code_Repo\javaRepo\data_center_2\data_center\data_center\src\main\resources" />
+      <recent name="C:\D\Code_Repo\javaRepo\data_center_2\data_center\data_center" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="RuoYiApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+      <module name="data_center" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.datacenter.RuoYiApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="SvnConfiguration">
+    <configuration />
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="f00e7054-73fc-4fc1-b6ea-6c5c0c4e38a7" name="Default Changelist" comment="" />
+      <created>1646012535214</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1646012535214</updated>
+      <workItem from="1646012538791" duration="12698000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="2" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="WindowStateProjectService">
+    <state x="736" y="413" width="447" height="221" key="#com.intellij.refactoring.move.moveClassesOrPackages.MoveClassesOrPackagesDialog.classes" timestamp="1646020152751">
+      <screen x="0" y="0" width="1920" height="1040" />
+    </state>
+    <state x="736" y="413" width="447" height="221" key="#com.intellij.refactoring.move.moveClassesOrPackages.MoveClassesOrPackagesDialog.classes/-1440.-872.1152.2016/0.0.1920.1040@0.0.1920.1040" timestamp="1646020152751" />
+    <state x="0" y="0" key="#com.intellij.refactoring.rename.AutomaticRenamingDialog" timestamp="1646020029104">
+      <screen x="0" y="0" width="1920" height="1040" />
+    </state>
+    <state x="0" y="0" key="#com.intellij.refactoring.rename.AutomaticRenamingDialog/-1440.-872.1152.2016/0.0.1920.1040@0.0.1920.1040" timestamp="1646020029104" />
+    <state x="690" y="266" key="#com.intellij.refactoring.safeDelete.UnsafeUsagesDialog" timestamp="1646020012077">
+      <screen x="0" y="0" width="1920" height="1040" />
+    </state>
+    <state x="690" y="266" key="#com.intellij.refactoring.safeDelete.UnsafeUsagesDialog/-1440.-872.1152.2016/0.0.1920.1040@0.0.1920.1040" timestamp="1646020012077" />
+    <state width="1876" height="313" key="GridCell.Tab.0.bottom" timestamp="1646025601780">
+      <screen x="0" y="0" width="1920" height="1040" />
+    </state>
+    <state width="1876" height="313" key="GridCell.Tab.0.bottom/-1440.-872.1152.2016/0.0.1920.1040@0.0.1920.1040" timestamp="1646025601780" />
+    <state width="1876" height="313" key="GridCell.Tab.0.center" timestamp="1646025601780">
+      <screen x="0" y="0" width="1920" height="1040" />
+    </state>
+    <state width="1876" height="313" key="GridCell.Tab.0.center/-1440.-872.1152.2016/0.0.1920.1040@0.0.1920.1040" timestamp="1646025601780" />
+    <state width="1876" height="313" key="GridCell.Tab.0.left" timestamp="1646025601780">
+      <screen x="0" y="0" width="1920" height="1040" />
+    </state>
+    <state width="1876" height="313" key="GridCell.Tab.0.left/-1440.-872.1152.2016/0.0.1920.1040@0.0.1920.1040" timestamp="1646025601780" />
+    <state width="1876" height="313" key="GridCell.Tab.0.right" timestamp="1646025601780">
+      <screen x="0" y="0" width="1920" height="1040" />
+    </state>
+    <state width="1876" height="313" key="GridCell.Tab.0.right/-1440.-872.1152.2016/0.0.1920.1040@0.0.1920.1040" timestamp="1646025601780" />
+    <state width="1876" height="313" key="GridCell.Tab.1.bottom" timestamp="1646025601781">
+      <screen x="0" y="0" width="1920" height="1040" />
+    </state>
+    <state width="1876" height="313" key="GridCell.Tab.1.bottom/-1440.-872.1152.2016/0.0.1920.1040@0.0.1920.1040" timestamp="1646025601781" />
+    <state width="1876" height="313" key="GridCell.Tab.1.center" timestamp="1646025601780">
+      <screen x="0" y="0" width="1920" height="1040" />
+    </state>
+    <state width="1876" height="313" key="GridCell.Tab.1.center/-1440.-872.1152.2016/0.0.1920.1040@0.0.1920.1040" timestamp="1646025601780" />
+    <state width="1876" height="313" key="GridCell.Tab.1.left" timestamp="1646025601780">
+      <screen x="0" y="0" width="1920" height="1040" />
+    </state>
+    <state width="1876" height="313" key="GridCell.Tab.1.left/-1440.-872.1152.2016/0.0.1920.1040@0.0.1920.1040" timestamp="1646025601780" />
+    <state width="1876" height="313" key="GridCell.Tab.1.right" timestamp="1646025601781">
+      <screen x="0" y="0" width="1920" height="1040" />
+    </state>
+    <state width="1876" height="313" key="GridCell.Tab.1.right/-1440.-872.1152.2016/0.0.1920.1040@0.0.1920.1040" timestamp="1646025601781" />
+    <state x="440" y="94" key="SettingsEditor" timestamp="1646012732195">
+      <screen x="0" y="0" width="1920" height="1040" />
+    </state>
+    <state x="440" y="94" key="SettingsEditor/-1440.-872.1152.2016/0.0.1920.1040@0.0.1920.1040" timestamp="1646012732195" />
+    <state x="662" y="254" width="596" height="532" key="find.popup" timestamp="1646014118535">
+      <screen x="0" y="0" width="1920" height="1040" />
+    </state>
+    <state x="662" y="254" width="596" height="532" key="find.popup/-1440.-872.1152.2016/0.0.1920.1040@0.0.1920.1040" timestamp="1646014118535" />
+    <state x="616" y="173" width="672" height="676" key="search.everywhere.popup" timestamp="1646018717870">
+      <screen x="0" y="0" width="1920" height="1040" />
+    </state>
+    <state x="616" y="173" width="672" height="676" key="search.everywhere.popup/-1440.-872.1152.2016/0.0.1920.1040@0.0.1920.1040" timestamp="1646018717870" />
+  </component>
+</project>

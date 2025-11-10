@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+"http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.demandplatform.project.business.mapper.DemandTaskInfoMapper">
+    
+    <resultMap type="DemandTaskInfo" id="DemandTaskInfoResult">
+        <result property="id"    column="id"    />
+        <result property="factoryId"    column="factory_id"    />
+        <result property="procedureName"    column="procedure_name"    />
+        <result property="workStationName"    column="work_station_name"    />
+        <result property="category"    column="category"    />
+        <result property="taskName"    column="task_name"    />
+        <result property="demandDesc"    column="demand_desc"    />
+        <result property="onlineTime"    column="online_time"    />
+        <result property="demandPlanTime"    column="demand_plan_time"    />
+        <result property="demandActualTime"    column="demand_actual_time"    />
+        <result property="functionPlanTime"    column="function_plan_time"    />
+        <result property="functionActualTime"    column="function_actual_time"    />
+        <result property="testPlanTime"    column="test_plan_time"    />
+        <result property="testActualTime"    column="test_actual_time"    />
+        <result property="onlinePlanTime"    column="online_plan_time"    />
+        <result property="onlineActualTime"    column="online_actual_time"    />
+        <result property="status"    column="status"    />
+        <result property="createBy"    column="create_by"    />
+        <result property="createName"    column="create_name"    />
+        <result property="createTime"    column="create_time"    />
+        <result property="updateBy"    column="update_by"    />
+        <result property="updateName"    column="update_name"    />
+        <result property="updateTime"    column="update_time"    />
+        <result property="remark"    column="remark"    />
+    </resultMap>
+
+    <sql id="selectDemandTaskInfoVo">
+        select dti.id, dti.factory_id, dti.procedure_name, dti.work_station_name, dti.category, dti.task_name, dti.demand_desc, dti.online_time
+            , dti.demand_plan_time, dti.demand_actual_time, dti.function_plan_time, dti.function_actual_time, dti.test_plan_time, dti.test_actual_time
+            , dti.online_plan_time, dti.online_actual_time, dti.status, dti.create_by, dti.create_time, dti.update_by, dti.update_time, dti.remark
+            , su1.nick_name create_name, su2.nick_name update_name
+        from demand_task_info dti
+        left join sys_user su1 on su1.user_name = dti.create_by
+        left join sys_user su2 on su2.user_name = dti.update_by
+    </sql>
+
+    <select id="selectDemandTaskInfoList" parameterType="DemandTaskInfo" resultMap="DemandTaskInfoResult">
+        <include refid="selectDemandTaskInfoVo"/>
+        <where>  
+            <if test="demandTaskInfo.factoryId != null "> and dti.factory_id = #{demandTaskInfo.factoryId}</if>
+            <if test="demandTaskInfo.procedureName != null  and demandTaskInfo.procedureName != ''"> and dti.procedure_name like concat('%', #{demandTaskInfo.procedureName}, '%')</if>
+            <if test="demandTaskInfo.workStationName != null  and demandTaskInfo.workStationName != ''"> and dti.work_station_name like concat('%', #{demandTaskInfo.workStationName}, '%')</if>
+            <if test="demandTaskInfo.category != null  and demandTaskInfo.category != ''"> and dti.category = #{demandTaskInfo.category}</if>
+            <if test="demandTaskInfo.taskName != null  and demandTaskInfo.taskName != ''"> and dti.task_name like concat('%', #{demandTaskInfo.taskName}, '%')</if>
+            <if test="demandTaskInfo.onlineTime != null "> and date_format(dti.online_time, '%Y-%m-%d') = date_format(#{demandTaskInfo.onlineTime}, '%Y-%m-%d')</if>
+            <if test="demandTaskInfo.beginTime != null and demandTaskInfo.beginTime != ''"> and date_format(dti.online_time, '%Y-%m-%d') &gt;= date_format(#{demandTaskInfo.beginTime}, '%Y-%m-%d')</if>
+            <if test="demandTaskInfo.endTime != null and demandTaskInfo.endTime != ''"> and date_format(dti.online_time, '%Y-%m-%d') &lt;= date_format(#{demandTaskInfo.endTime}, '%Y-%m-%d')</if>
+            <if test="demandTaskInfo.createName != null  and demandTaskInfo.createName != ''"> and su1.user_name like concat('%', #{demandTaskInfo.createName}, '%')</if>
+            <if test="demandTaskInfo.updateName != null  and demandTaskInfo.updateName != ''"> and su2.user_name like concat('%', #{demandTaskInfo.updateName}, '%')</if>
+            <if test="demandTaskInfo.factoryIdList != null and demandTaskInfo.factoryIdList.size > 0">
+                AND dti.factory_id IN
+                <foreach collection="demandTaskInfo.factoryIdList" item="item" open="(" separator="," close=")">
+                    #{item}
+                </foreach>
+            </if>
+        </where>
+        order by dti.id desc
+    </select>
+    
+    <select id="selectDemandTaskInfoById" parameterType="Long" resultMap="DemandTaskInfoResult">
+        <include refid="selectDemandTaskInfoVo"/>
+        where dti.id = #{id}
+    </select>
+
+</mapper>

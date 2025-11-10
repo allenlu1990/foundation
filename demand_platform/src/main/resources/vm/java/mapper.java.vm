@@ -1,0 +1,42 @@
+package ${packageName}.mapper;
+
+import com.baomidou.mybatisplus.core.mapper.BaseMapper;
+import com.baomidou.mybatisplus.core.metadata.IPage;
+import java.util.List;
+import ${packageName}.domain.${ClassName};
+import org.apache.ibatis.annotations.Param;
+
+/**
+ * ${functionName}Mapper接口
+ * 
+ * @author ${author}
+ * @date ${datetime}
+ */
+public interface ${ClassName}Mapper extends BaseMapper<${ClassName}>
+{
+    /**
+     * 查询${functionName}
+     * 
+     * @param ${pkColumn.javaField} ${functionName}ID
+     * @return ${functionName}
+     */
+    public ${ClassName} select${ClassName}ById(${pkColumn.javaType} ${pkColumn.javaField});
+
+    /**
+     * 查询${functionName}列表(不分页)
+     * 
+     * @param ${className} ${functionName}
+     * @return ${functionName}集合
+     */
+    public List<${ClassName}> select${ClassName}List(@Param("${className}") ${ClassName} ${className});
+
+    /**
+     * 查询${functionName}列表(不分页)
+     *
+     * @param page    分页信息
+     * @param ${className} ${functionName}
+     * @return ${functionName}集合
+     */
+    public IPage<${ClassName}> select${ClassName}List(IPage<${ClassName}> page, @Param("${className}") ${ClassName} ${className});
+
+}

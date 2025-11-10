@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.demandplatform.project.monitor.mapper.SysJobMapper">
+
+    <resultMap type="SysJob" id="SysJobResult">
+        <id property="jobId" column="job_id"/>
+        <result property="jobName" column="job_name"/>
+        <result property="jobGroup" column="job_group"/>
+        <result property="factoryIds" column="factory_ids"/>
+        <result property="invokeTarget" column="invoke_target"/>
+        <result property="cronExpression" column="cron_expression"/>
+        <result property="invokeNodeIds" column="invoke_node_ids"/>
+        <result property="misfirePolicy" column="misfire_policy"/>
+        <result property="concurrent" column="concurrent"/>
+        <result property="status" column="status"/>
+        <result property="createBy" column="create_by"/>
+        <result property="createTime" column="create_time"/>
+        <result property="updateBy" column="update_by"/>
+        <result property="updateTime" column="update_time"/>
+        <result property="remark" column="remark"/>
+        <result property="jobType" column="job_type"/>
+    </resultMap>
+
+    <sql id="selectJobVo">
+        select job_id, job_name, job_group, factory_ids, invoke_target, cron_expression, invoke_node_ids, misfire_policy, concurrent, status, create_by, create_time, remark, job_type
+		from sys_job
+    </sql>
+
+    <select id="selectJobList" resultMap="SysJobResult">
+        <include refid="selectJobVo"/>
+        <where>
+            <if test="job.jobName != null and job.jobName != ''">
+                AND job_name like concat('%', #{job.jobName}, '%')
+            </if>
+            <if test="job.jobGroup != null and job.jobGroup != ''">
+                AND job_group = #{job.jobGroup}
+            </if>
+            <if test="job.status != null and job.status != ''">
+                AND status = #{job.status}
+            </if>
+            <if test="job.invokeTarget != null and job.invokeTarget != ''">
+                AND invoke_target like concat('%', #{job.invokeTarget}, '%')
+            </if>
+            <if test="job.jobType != null and job.jobType != ''">
+                AND job_type = #{job.jobType}
+            </if>
+            <if test="job.jobTypeList != null and job.jobTypeList.size > 0">
+                AND job_type IN
+                <foreach collection="job.jobTypeList" item="item" open="(" separator="," close=")">
+                    #{item}
+                </foreach>
+            </if>
+            <if test="job.factoryIdList != null and job.factoryIdList.size > 0">
+                AND
+                <foreach collection="job.factoryIdList" item="item" open="(" separator=" OR " close=")">
+                    find_in_set(#{item}, factory_ids)
+                </foreach>
+            </if>
+        </where>
+    </select>
+
+</mapper>
